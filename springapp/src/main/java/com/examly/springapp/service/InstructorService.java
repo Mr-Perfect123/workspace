@@ -4,6 +4,7 @@ import com.examly.springapp.model.Instructor;
 import com.examly.springapp.repository.InstructorRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
 import java.util.List;
 
 @Service

@@ -1,1 +1,7 @@
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/model/Instructor.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/service/InstructorService.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/configuration/CorsConfiguration.java
 /home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/SpringappApplication.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/controller/InstructorController.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/exception/InvalidTeachingStyleException.java
+/home/coder/project/workspace/springapp/src/main/java/com/examly/springapp/repository/InstructorRepo.java
