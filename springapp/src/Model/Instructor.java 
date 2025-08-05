@@ -1,0 +1,29 @@
+package com.examly.springapp.model;
+
+import jakarta.persistence.*;
+
+@Entity
+public class Instructor {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private int id;
+
+    private String name;
+    private String teachingStyle;
+    private String danceSpecialty;
+    private String availability;
+    private String phoneNumber;
+
+    public Instructor() {}
+
+    public Instructor(String name, String teachingStyle, String danceSpecialty, String availability, String phoneNumber) {
+        this.name = name;
+        this.teachingStyle = teachingStyle;
+        this.danceSpecialty = danceSpecialty;
+        this.availability = availability;
+        this.phoneNumber = phoneNumber;
+    }
+
+    // Getters and Setters
+}
